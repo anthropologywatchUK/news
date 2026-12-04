@@ -3,6 +3,18 @@
   "updated": "2026-12-04",
   "items": [
     {
+      "id": "2026-12-gaen-anthropology-policy-practice",
+      "date": "2026-12-01",
+      "date_precision": "month",
+      "stream": "public",
+      "title": "Putting anthropology and ethnography into policy practice",
+      "summary": "A new report from the Government Anthropology and Ethnography Network makes the case for wider use of anthropology in government, with five case studies from policing, health, rail travel, data and children's wellbeing.",
+      "outlet": "Government Anthropology and Ethnography Network",
+      "url": "https://therai.org.uk/wp-content/uploads/2026/12/GAEN-REPORT-2026.pdf",
+      "status": "published",
+      "added": "2026-12-04"
+    },
+    {
       "id": "2026-12-02-alfuraih-porous-archiving",
       "date": "2026-12-02",
       "date_precision": "day",
